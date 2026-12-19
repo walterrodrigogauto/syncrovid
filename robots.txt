@@ -1,0 +1,7 @@
+# Syncrovid — https://syncrovid.com
+# Reacciones musicales sincronizadas con su canción original.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://syncrovid.com/sitemap.xml
